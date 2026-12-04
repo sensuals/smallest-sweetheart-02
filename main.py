@@ -1,0 +1,3 @@
+import os,re,json;c=re.compile(r"\w+").findall
+for o in os.listdir("/input"):
+ a,t,i,s=json.load(open("/input/"+o)).values();e={s.lower()for s in c(s)if s[2:]};r={n for i in i if i>"d"and e&{*c(i[6:].lower())}for n in c(i[6:])if n!=n.lower()};t=",rant,glad,,,,hug,,,rest,safe,hype,,alone,quest".split(",")[sum(t.encode())%17];open("/output/"+o[:-2]+"out","w").write(json.dumps({"reply":" ".join([t,a,t,*sorted(r),t]),"remember":re.findall(".{1,99} "," ".join(sorted({n for n in c(s)if n!=n.lower()}))+" ")}))
